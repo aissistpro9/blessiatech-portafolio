@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0b1b3a;
+  --color-navy-deep: #07122a;
+  --color-ink: #14213d;
+  --color-paper: #f5f3ee;
+  --color-line: #e2ded5;
+  --color-muted: #5f6b7e;
+  --color-teal: #0e9886;
+  --color-mint: #4fdcc3;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Poppins", "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(14, 152, 134, 0.18);
+}
+
+/* Onda de audio sutil para el ejemplo de voz */
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+.wave-bar {
+  transform-origin: center;
+  animation: wave 1.4s ease-in-out infinite;
+}
